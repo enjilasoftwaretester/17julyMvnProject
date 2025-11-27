@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-23T08:23:50 IST" name="Suite" finished-at="2025-11-23T08:23:51 IST" duration-ms="916">
+    <groups>
+    </groups>
+    <test started-at="2025-11-23T08:23:50 IST" name="Test" finished-at="2025-11-23T08:23:51 IST" duration-ms="916">
+      <class name="Second_Pack16thJune.HomePage">
+        <test-method signature="Customer_Review()[pri:0, instance:Second_Pack16thJune.HomePage@64bce832]" started-at="2025-11-23T08:23:51 IST" name="Customer_Review" finished-at="2025-11-23T08:23:51 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Customer_Review -->
+        <test-method signature="Menue_Option()[pri:0, instance:Second_Pack16thJune.HomePage@64bce832]" started-at="2025-11-23T08:23:51 IST" name="Menue_Option" finished-at="2025-11-23T08:23:51 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Menue_Option -->
+        <test-method signature="Produc_Tab()[pri:0, instance:Second_Pack16thJune.HomePage@64bce832]" started-at="2025-11-23T08:23:51 IST" name="Produc_Tab" finished-at="2025-11-23T08:23:51 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Produc_Tab -->
+        <test-method signature="Search_Product()[pri:0, instance:Second_Pack16thJune.HomePage@64bce832]" started-at="2025-11-23T08:23:51 IST" name="Search_Product" finished-at="2025-11-23T08:23:51 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search_Product -->
+      </class> <!-- Second_Pack16thJune.HomePage -->
+      <class name="First_Pack16thJune.Registration">
+        <test-method signature="UserId_Creat()[pri:0, instance:First_Pack16thJune.Registration@30e868be]" started-at="2025-11-23T08:23:50 IST" name="UserId_Creat" finished-at="2025-11-23T08:23:50 IST" duration-ms="390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserId_Creat -->
+        <test-method signature="User_EmailId()[pri:0, instance:First_Pack16thJune.Registration@30e868be]" started-at="2025-11-23T08:23:51 IST" name="User_EmailId" finished-at="2025-11-23T08:23:51 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- User_EmailId -->
+        <test-method signature="Usre_MobileNo()[pri:0, instance:First_Pack16thJune.Registration@30e868be]" started-at="2025-11-23T08:23:51 IST" name="Usre_MobileNo" finished-at="2025-11-23T08:23:51 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Usre_MobileNo -->
+      </class> <!-- First_Pack16thJune.Registration -->
+      <class name="Third_Pack16thJune.WishList">
+        <test-method signature="MultipleProduct()[pri:0, instance:Third_Pack16thJune.WishList@764faa6]" started-at="2025-11-23T08:23:51 IST" name="MultipleProduct" finished-at="2025-11-23T08:23:51 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MultipleProduct -->
+        <test-method signature="ProductList()[pri:0, instance:Third_Pack16thJune.WishList@764faa6]" started-at="2025-11-23T08:23:51 IST" name="ProductList" finished-at="2025-11-23T08:23:51 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductList -->
+      </class> <!-- Third_Pack16thJune.WishList -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
